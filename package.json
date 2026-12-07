@@ -1,0 +1,15 @@
+{
+  "name": "launchpad-js-starter",
+  "version": "1.0.0",
+  "description": "Practice the JavaScript you need before React, with small salon and shop examples.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "one": "node scripts/one.js"
+  }
+}
